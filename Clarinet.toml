@@ -1,12 +1,16 @@
 [project]
 name = "decentralized-ride-sharing-protocol"
 description = "Blockchain project: decentralized-ride-sharing-protocol"
-authors = ["Johnbright42209932 <>"]
+authors = ["Automated Builder <automation@blockchain.dev>"]
 telemetry = false
 cache_dir = ".clarinet"
+requirements = []
 
-[contracts.main-contract]
-path = "contracts/main-contract.clar"
-clarinet_version = "1.0.0"
+[contracts.ride-matching-engine]
+path = "contracts/ride-matching-engine.clar"
+depends_on = []
 
-[requirements]
+[contracts.driver-passenger-safety-vault]
+path = "contracts/driver-passenger-safety-vault.clar"
+depends_on = []
+
