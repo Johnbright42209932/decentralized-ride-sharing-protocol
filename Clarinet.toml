@@ -1,0 +1,12 @@
+[project]
+name = "decentralized-ride-sharing-protocol"
+description = "Blockchain project: decentralized-ride-sharing-protocol"
+authors = ["Johnbright42209932 <>"]
+telemetry = false
+cache_dir = ".clarinet"
+
+[contracts.main-contract]
+path = "contracts/main-contract.clar"
+clarinet_version = "1.0.0"
+
+[requirements]
